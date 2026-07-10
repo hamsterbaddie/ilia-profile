@@ -1,0 +1,355 @@
+/* --- RESET & BASIC STYLES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- THEME COLORS & TYPOGRAPHY --- */
+.gold-text {
+    color: #D4AF37;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-weight: 300;
+    color: #cccccc;
+}
+
+/* --- REUSABLE UTILITIES --- */
+.gold-line {
+    height: 1.5px;
+    background-color: #D4AF37;
+    margin: 15px 0;
+}
+.gold-line.short { width: 60px; }
+.gold-line.long { width: 100%; max-width: 400px; }
+
+/* --- HEADER NAVIGATION --- */
+.main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9) 60%, rgba(0,0,0,0));
+    z-index: 1000;
+}
+
+.main-header .logo {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    margin-left: 30px;
+    letter-spacing: 1.5px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, 
+.nav-links a.active {
+    color: #D4AF37;
+    border-bottom: 1px solid #D4AF37;
+    padding-bottom: 4px;
+}
+
+/* --- GLOBAL PAGE CONTENT LAYOUT --- */
+.content-wrapper {
+    flex: 1;
+    padding: 140px 8% 60px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.center-title {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* --- SCROLL/NAVIGATION PROMPT --- */
+.scroll-prompt {
+    width: 100%;
+    text-align: center;
+    padding: 40px 0 10px 0;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+}
+.scroll-prompt a {
+    color: #888888;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.scroll-prompt a:hover {
+    color: #D4AF37;
+}
+
+/* --- PERSISTENT FOOTER --- */
+.main-footer {
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Social icons section */
+.main-footer .footer-socials {
+    background-color: #000000;
+    padding: 25px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Target and scale custom image icons */
+.main-footer .footer-socials a img {
+    width: 35px;
+    height: auto;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.main-footer .footer-socials a:hover img {
+    transform: scale(1.1);
+}
+
+/* Gold bar copyright section */
+.main-footer .footer-bottom {
+    background-color: #C5A028;
+    color: #000000;
+    text-align: center;
+    padding: 12px 0;
+}
+
+.main-footer .footer-bottom p {
+    color: #000000;
+    font-family: 'Cinzel', serif; /* Keeps standard serif formatting for style alignment */
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* --- PAGE 1: HOME --- */
+.home-grid { height: auto; width: auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1.8fr 1fr;
+    align-items: bottom;
+    gap: 40px;
+    flex-grow: 1;
+}
+.gold-line
+.hero-text-right p { height: 50vh; width: 35vh;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.hero-text-left h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+}
+
+.hero-center-img {
+    height: 50vh; width: 80vh;
+    border: 1px solid #222;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #222;
+    padding-top: 30px;
+}
+
+.stat-item h2 {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.stat-item p {
+    font-size: 0.8rem;
+    color: #888888;
+}
+
+/* --- PAGE 2: PERSONAL LIFE --- */
+.personal-grid {
+    display: grid; height: 130vh; width: 160vh;
+    grid-template-columns: 1fr 1fr;
+    gap: 8%;
+    align-items: start;
+    flex-grow: 1;
+}
+
+.bio-text { margin-bottom: 30px; }
+.meta-info-block { margin-top: 30px; }
+.meta-info-block h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 5px; }
+
+.personal-left-col  {
+    display: flex; height: 130vh; width: 100vh;
+    flex-direction: column;
+    gap: 30px;
+}
+.personal-right-col {
+    display: flex; height: 140vh; width: 70vh;
+    flex-direction: column;
+    gap: 30px;
+}
+.img-wrapper-top { height: 60vh; width: 50vh; }
+.img-wrapper-bottom { height: 50vh; width: 50vh; }
+
+/* --- PAGE 3: CAREER JOURNEY --- */
+.career-layout {
+    display: grid; height: 160vh; width: 150vh;
+    grid-template-columns: 1fr 1fr;
+    gap: 10%;
+    flex-grow: 1;
+}
+.career-left, .career-right {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+.img-frame-stretch { height: 90vh; width: 70vh;}
+.img-frame-low { height: 90vh; width: 70vh; }
+.timeline-block h3 { font-size: 1.4rem; color: #ffffff; margin-bottom: 5px; }
+.text-right { text-align: right; }
+
+/* --- PAGE 4: CAREER HIGHLIGHTS --- */
+.highlights-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    flex-grow: 1;
+    justify-content: center;
+}
+.highlight-hero-row {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+.highlight-hero-img { height: 60vh; width: 120vh; }
+.highlight-hero-title h2 { font-size: 3rem; line-height: 1.2; }
+.highlight-secondary-row {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 40px;
+    align-items: center;
+}
+.highlight-sec-img { height: 60vh; width: 90vh;  }
+.highlight-sec-text p { font-size: 3rem; font-family: 'Cinzel', serif; line-height: 1.3; }
+
+/* --- PAGE 5: HONORS --- */
+.honors-grid {
+    display: grid; height: 100vh; width: 150vh;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 8%;
+    align-items: center;
+    flex-grow: 1;
+}
+.subtitle { font-style: italic; color: #888; margin-top: -15px; }
+.honor-list { margin-top: 30px; display: flex; flex-direction: column; gap: 25px; }
+.honor-item h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 5px; }
+.honors-right { height: 105vh; width: 75vh; }
+
+/* --- PAGE 6: STYLES & INFLUENCE --- */
+.style-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 8%;
+    align-items: center;
+    flex-grow: 1;
+}
+.style-left-content { display: flex; flex-direction: column; gap: 30px; }
+.style-img-box { height: 50vh; width: 80vh; }
+.style-text-block { margin-top: 35px; }
+.style-text-block h3 { font-size: 1.2rem; margin-bottom: 8px; }
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+@media (max-width: 992px) {
+    .home-grid, .personal-grid, .career-layout, .highlight-hero-row, .highlight-secondary-row, .honors-grid, .style-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .content-wrapper { padding: 120px 5% 40px 5%; }
+    .main-header { padding: 20px 5%; }
+    .nav-links a { margin-left: 15px; font-size: 0.75rem; }
+    .text-right { text-align: left; }
+    .stats-container { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+}
+
+/* Top black section for socials */
+.footer-socials {
+  background-color: #000000;
+  padding: 30px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; 
+}
+
+/* Size and style your custom image icons */
+.footer-socials a img {
+  width: 35px;         /* Adjust width to match your design size */
+  height: auto;        /* Maintains aspect ratio */
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+/* Hover effect for the images */
+.footer-socials a:hover img {
+  transform: scale(1.1); 
+}
+
+/* Bottom gold bar for copyright */
+.footer-bottom {
+  background-color: #d4af37; 
+  padding: 12px 0;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
